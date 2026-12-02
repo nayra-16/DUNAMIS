@@ -1,0 +1,11 @@
+
+D:\DUNAMIS\frontend\src\hooks\useAuth.tsx
+  47:39  error    'password' is defined but never used. Allowed unused args must match /^_/u                                                      @typescript-eslint/no-unused-vars
+  91:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+D:\DUNAMIS\frontend\src\pages\public\TrackingPage.tsx
+   28:52  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  187:52  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+✖ 4 problems (1 error, 3 warnings)
+
